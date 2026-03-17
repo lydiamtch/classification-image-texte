@@ -1,6 +1,6 @@
 # Classification de données textuelles et visuelles – Apprentissage supervisé et non supervisé
 
-## 📌 Description du projet
+##  Description du projet
 
 Ce projet a été réalisé dans le cadre de la L2 MIASHS (Université Paul Valéry) sous la direction de Mme Nafissa KHIARI.  
 L’objectif est d’explorer des techniques d’**apprentissage non supervisé** et **supervisé** pour classer des images et leurs légendes en différentes catégories : **drôle**, **nature**, **moment de vie**, et **citation**.
@@ -9,13 +9,13 @@ Le projet démontre la capacité des algorithmes à extraire des connaissances u
 
 ---
 
-## 🧠 1. Apprentissage non supervisé (images)
+##  1. Apprentissage non supervisé (images)
 
-### 🖼️ Jeu de données
+###  Jeu de données
 - 100 images réparties en 4 catégories : drôle, nature, moment de vie, citation
 - Source : [Kaggle – Instagram Images with Captions](https://www.kaggle.com/datasets/prithvijanjale/instagram-images-with-captions)
 
-### ⚙️ Chaîne de traitement
+###  Chaîne de traitement
 1. **Importation des images** (widget `Import Images`)
 2. **Extraction des caractéristiques visuelles** avec `Image Embedding` (modèle InceptionV3)
 3. **Clustering K-means** (4 clusters)
@@ -23,20 +23,20 @@ Le projet démontre la capacité des algorithmes à extraire des connaissances u
 5. **Calcul des distances** (cosinus)
 6. **Clustering hiérarchique**
 
-### 📊 Résultats
+###  Résultats
 - Les images ont été correctement regroupées par catégories
 - Des sous-catégories ont émergé (ex : paysages avec mer vs verdure)
 - Quelques erreurs de classification dues à des similarités visuelles
 
 ---
 
-## 📝 2. Apprentissage supervisé (légendes)
+##  2. Apprentissage supervisé (légendes)
 
-### 📄 Jeu de données
+###  Jeu de données
 - Fichier CSV contenant des légendes associées aux 4 catégories
 - Nettoyage des textes : suppression des mots vides, verbes d’état, etc.
 
-### ⚙️ Chaîne de traitement
+###  Chaîne de traitement
 1. **Importation des données** (`Corpus`)
 2. **Nettoyage** (`Process Text`)
 3. **Transformation en sac de mots** (`Bag of Words`)
@@ -46,7 +46,7 @@ Le projet démontre la capacité des algorithmes à extraire des connaissances u
 5. **Évaluation** : `Test & Score`, matrice de confusion
 6. **Prédiction** sur un corpus non étiqueté
 
-### 📊 Résultats
+###  Résultats
 | Modèle | Citation | Drôle | Moment de vie | Nature |
 |--------|----------|-------|----------------|--------|
 | Naive Bayes | 17/20 | 20/20 | 17/20 | 16/20 |
@@ -57,7 +57,7 @@ Le projet démontre la capacité des algorithmes à extraire des connaissances u
 
 ---
 
-## 🛠️ Technologies utilisées
+##  Technologies utilisées
 
 - **Orange Data Mining** (widgets : Import Images, Image Embedding, K-means, MDS, Corpus, Process Text, Bag of Words, Test & Score, etc.)
 - **Modèles pré-entraînés** : InceptionV3 (extraction de caractéristiques)
@@ -68,7 +68,7 @@ Le projet démontre la capacité des algorithmes à extraire des connaissances u
 
 ---
 
-## 🚀 Objectifs pédagogiques
+##  Objectifs pédagogiques
 
 - Comprendre la différence entre apprentissage supervisé et non supervisé
 - Manipuler des données visuelles et textuelles
@@ -77,7 +77,7 @@ Le projet démontre la capacité des algorithmes à extraire des connaissances u
 
 ---
 
-## 👩‍💻 Auteure
+##  Auteure
 
 **Lydia Moutchachou**  
 Étudiante en L2 MIASHS – Université Paul Valéry Montpellier 3  
@@ -86,7 +86,7 @@ Le projet démontre la capacité des algorithmes à extraire des connaissances u
 
 ---
 
-## 📎 Liens utiles
+##  Liens utiles
 
 - [Lien vers le dataset Kaggle](https://www.kaggle.com/datasets/prithvijanjale/instagram-images-with-captions)
 - [Documentation Orange Data Mining](https://orangedatamining.com/)
